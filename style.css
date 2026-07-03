@@ -1,0 +1,46 @@
+.list-a li:first-child{
+
+}
+
+.list-a li:last-child{
+
+}
+
+.list-a li:only-child{
+
+}
+
+.list-a li:nth-child(3){
+
+}
+
+.list-a li:nth-child(odd){
+
+}
+.list-a li:nth-child(even){
+2,4,6,8
+}
+
+.list-a li:nth-child(3n){
+ 3, 6, 9, 12,15
+}
+
+.list-a li:nth-child(3n+1){
+ 1, 4, 7, 10, 13
+}
+
+.list-a li:nth-child(-n+3){
+ 1, 2, 3
+}
+
+.list-a li:nth-child(n+4){
+    4, 5, 6, 7, 8
+}
+
+:hover{
+
+}
+
+:focus{
+    
+}
